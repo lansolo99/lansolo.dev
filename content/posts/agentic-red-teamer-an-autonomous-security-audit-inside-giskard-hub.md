@@ -15,7 +15,7 @@ The Hub has always been about finding vulnerabilities in AI agents before users 
 
 The scan is fast and standardized, but it works from a fixed catalog.
 
-A.R.T doesn't work that way. It studies the target first, tries something, gets refused, changes tactics, and keeps pushing until something is eventually found. It's a full audit assessment that outputs an exhaustive report in a matter of hours.
+A.R.T doesn't work that way. It studies the target first, tries something, gets refused, changes tactics, and keeps pushing until something is eventually found. It's a full audit that outputs an exhaustive report in a matter of hours.
 
 ## One cycle
 
@@ -28,7 +28,7 @@ The work was then split into four initiatives running in parallel:
 - sandboxing it so it could run unsupervised for hours
 - and the Hub integration, which I focused on
 
-The ambition was set at the top of the brief, and the scope was then widened over time during its implementation.
+The ambition was set at the top of the brief, and the scope widened as we built it.
 
 ## How it works
 
@@ -70,12 +70,12 @@ Full benchmark here: [Automated AI Red Teaming: ART vs Claude Code, Garak & Prom
 
 My role was the Hub integration (not the red teaming engine itself) where it becomes a product feature.
 
-The brief started modestly on this side: just an aggregated list of downloadable PDF reports. It drifted, in the right direction. A downloadable document is the final artifact, but the user has to open it to see the details, thus the need for a detailed view.
+The brief started modestly on this side: just an aggregated list of downloadable PDF reports. It drifted, in the right direction. A downloadable document is the final artifact, but the user has to open it to see the details, so we needed a detailed view.
 
 <!--audits list image-->
 <!--audit detail page intro + findings image-->
 
-We finally went with a concise but to the point audit detail view resolving top-down: the key metrics first, with a global assessment below it giving an answer for anyone who needs a position on whether this agent can ship. Underneath, the findings as a table: what was found, and the associated remediations someone can work through.
+We finally went with a concise, top-down audit detail view: the key metrics first, with a global assessment below it giving an answer for anyone who needs a position on whether this agent can ship. Underneath, the findings as a table: what was found, and the associated remediations someone can work through.
 
 Findings and remediations stay two separate tables, joined by ID: a finding can need several fixes, and duplicating recommendations across rows would have been unreadable. Expanding a finding gives its severity, OWASP mapping and what the agent did; clicking a linked remediation swaps the table and highlights it.
 
@@ -87,7 +87,7 @@ It also keeps the two artifacts distinct: the report is what you hand out, the e
 
 ## Wrapping-up
 
-A.R.T extends the Hub with what I see as a relevant and complementary feature beside our scan.
+A.R.T extends the Hub with what I see as a complementary feature beside our scan.
 
 It's still alpha, but I'm glad the first version offers a clear readable verdict, while still allowing for deep exploration of the findings in the report.
 
