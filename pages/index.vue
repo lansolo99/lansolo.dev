@@ -87,9 +87,9 @@ export default {
       return { posts, postsCounter: postsCounter.length }
     },
     setFilter() {
-      if (this.selectedTags.length === 0) return null
+      if (this.selectedTags.length === 0) return { draft: { $ne: true } }
 
-      return { tags: { $containsAny: this.selectedTags } }
+      return { tags: { $containsAny: this.selectedTags }, draft: { $ne: true } }
     },
     async infiniteHandler($state) {
       console.log('infiniteHandler')

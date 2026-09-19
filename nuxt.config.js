@@ -234,8 +234,10 @@ export default {
   generate: {
     async routes() {
       const { $content } = require('@nuxt/content')
-      const files = await $content('posts').only(['path']).fetch()
-      return files.map((file) => (file.path === '/index' ? '/' : file.path))
+      const files = await $content('posts').only(['path', 'draft']).fetch()
+      return files
+        .filter((file) => !file.draft)
+        .map((file) => (file.path === '/index' ? '/' : file.path))
     },
     ignore: [
       'static', // dir.static

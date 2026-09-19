@@ -132,12 +132,16 @@ import dpr from '@/mixins/dpr.js'
 export default {
   name: 'Post',
   mixins: [dpr],
-  async asyncData({ $content, params }) {
+  async asyncData({ $content, params, error }) {
     const post = await $content('posts', params.slug).fetch()
+
+    if (post.draft) {
+      return error({ statusCode: 404, message: 'Post not found' })
+    }
 
     const relatedPosts = await $content('posts')
       .only(['title', 'type', 'imgCover', 'tags', 'createdAt', 'path'])
-      .where({ slug: { $ne: params.slug } })
+      .where({ slug: { $ne: params.slug }, draft: { $ne: true } })
       .sortBy('createdAt', 'desc')
       .limit(4)
       .fetch()

@@ -5,6 +5,7 @@ description: Journey of designing our new Agentic Red Teamer feature.
 imgCover: 'red-teamer-building-a-button-based-ai-chatbot-game'
 tags: [figma, next, Tailwind, devs, cinema 4D, AI, Blender]
 createdAt: 2026-08-10
+draft: true
 ---
 
 This post is about A.R.T (Agentic Red Teamer), the latest feature we've been building at Giskard. Currently in early alpha.
