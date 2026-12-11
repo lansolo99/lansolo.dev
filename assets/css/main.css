@@ -118,6 +118,19 @@ body {
       }
     }
   }
+
+  ol {
+    counter-reset: ol-item;
+
+    li {
+      counter-increment: ol-item;
+
+      &:before {
+        content: counter(ol-item);
+        @apply top-0 translate-y-0 w-auto h-auto rounded-none bg-transparent text-primary-500 font-bold;
+      }
+    }
+  }
 }
 
 span.singleMdCode {
