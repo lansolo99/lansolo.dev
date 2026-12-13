@@ -1,7 +1,7 @@
 ---
 title: 'AI-everything'
 type: 'article'
-description: Describing my current ai-assisted workflows for dev, UI design, 3D design and motion design.
+description: Describing my current AI-assisted workflows for dev, UI, 3D and motion design.
 imgCover: '2026-ai-everything-cover'
 tags: [zed, blender, after effects, figma, ai]
 createdAt: 2026-12-13

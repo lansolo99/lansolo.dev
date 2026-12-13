@@ -263,7 +263,7 @@ export default {
         {
           hid: 'og:image',
           property: 'og:image',
-          content: `https://res.cloudinary.com/lansolo99/image/upload/c_fit,dpr_auto,q_auto,w_1000/lansolo.dev/posts/${this.post.imgCover}`,
+          content: `https://res.cloudinary.com/lansolo99/image/upload/c_fit,dpr_auto,q_auto,w_1200/lansolo.dev/posts/${this.post.imgCover}`,
         },
         {
           hid: 'og:image:alt',
